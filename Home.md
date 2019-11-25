@@ -6,6 +6,6 @@ slightly dated documentation for running icosfit itself, but does not cover the 
 utilities at all.
 
 Features I would like to cover here include:
-* Changes in icosfit and the utilities over time
+* [Changes](https://github.com/nthallen/icosfit/wiki/Changes) in icosfit and the utilities over time
 * Tutorials for getting started
 * Reference to the support utilities
