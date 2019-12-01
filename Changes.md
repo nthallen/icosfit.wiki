@@ -1,5 +1,5 @@
 # Changes
-## V4.2.0 Soon
+## V4.2.0 December 1, 2019
 * New Matlab optimization tools
 ## V4.1.0 October 23, 2019
 * Added levmar options to icosfit config file syntax
