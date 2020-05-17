@@ -24,7 +24,7 @@
 * dispfix
 ## Fit Optimization Tools
 * [icosfit_optimizer](../icosfit_optimizer): framework for specific optimizers
-* [baseline_optimizer](../baseline_optimizer): build an optimal baseline file
+* [baseline_optimizer](../baseline_optimizer-class): build an optimal baseline file
 * epsilon2_optimizer: select the best value of epsilon2 for the fastest fits
 * maxiterations_optimizer: select the best value of MaxIterations for the fastest fits
 ## Tools for Custom Analyses
