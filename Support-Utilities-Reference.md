@@ -23,8 +23,10 @@
 * diagnose
 * dispfix
 ## Fit Optimization Tools
+* icosfit_optimizer: framework for specific optimizers
 * baseline_optimizer
 * epsilon2_optimizer
+* maxiterations_optimizer
 ## Tools for Custom Analyses
 * rrresid
 * icos_resample
