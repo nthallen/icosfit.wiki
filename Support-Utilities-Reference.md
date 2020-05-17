@@ -23,7 +23,7 @@
 * diagnose
 * dispfix
 ## Fit Optimization Tools
-* icosfit_optimizer: framework for specific optimizers
+* [icosfit_optimizer](../icosfit_optimizer): framework for specific optimizers
 * baseline_optimizer
 * epsilon2_optimizer
 * maxiterations_optimizer
