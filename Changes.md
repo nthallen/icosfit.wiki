@@ -1,4 +1,10 @@
 # Changes
+## V4.2.3 May 15, 2020 [d54e448c](https://github.com/nthallen/icosfit/commit/d54e448c55c0f661311c7f089384801e2e7c2c68)
+* nu_F0 resets nu_F0 before each scan
+## V4.2.2 March 26, 2020 [8c4714bb](https://github.com/nthallen/icosfit/commit/8c4714bb7c9a0aa19ecca32d1208cafabcb435ea)
+* Better handling on fixed lines to support outside lines
+## V4.2.1 December 1, 2019
+* Administrivia to cleanup release
 ## V4.2.0 December 1, 2019
 * New Matlab optimization tools
 ## V4.1.0 October 23, 2019
