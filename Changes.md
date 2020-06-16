@@ -1,17 +1,20 @@
 # Changes
-## V4.2.3 May 15, 2020 [d54e448c](https://github.com/nthallen/icosfit/commit/d54e448c55c0f661311c7f089384801e2e7c2c68)
+### V4.2.4 June 16, 2020
+* Fixed parameter scaling bug with line number density
+* Cleaned up optimization tools
+### V4.2.3 May 15, 2020 [d54e448c](https://github.com/nthallen/icosfit/commit/d54e448c55c0f661311c7f089384801e2e7c2c68)
 * nu_F0 resets nu_F0 before each scan
-## V4.2.2 March 26, 2020 [8c4714bb](https://github.com/nthallen/icosfit/commit/8c4714bb7c9a0aa19ecca32d1208cafabcb435ea)
+### V4.2.2 March 26, 2020 [8c4714bb](https://github.com/nthallen/icosfit/commit/8c4714bb7c9a0aa19ecca32d1208cafabcb435ea)
 * Better handling on fixed lines to support outside lines
-## V4.2.1 December 1, 2019
+### V4.2.1 December 1, 2019
 * Administrivia to cleanup release
-## V4.2.0 December 1, 2019
+### V4.2.0 December 1, 2019
 * New Matlab optimization tools
-## V4.1.0 October 23, 2019
+### V4.1.0 October 23, 2019
 * Added levmar options to icosfit config file syntax
 * Added debugging and validation options
 * Fixed several off-by-one errors left from switch to 0-based addressing
-## V4.0.1 August 19, 2019
+### V4.0.1 August 19, 2019
 * Packaging updates and installation setup scripts
-## V4.0.0 August 14, 2019
+### V4.0.0 August 14, 2019
 * Rewritten to use a free open source Levenberg-Marquardt engine. The source code is included directly in this repository.
