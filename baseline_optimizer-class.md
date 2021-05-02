@@ -1,5 +1,8 @@
 # baseline_optimizer class
 
+The baseline_optimizer class is one customization of the general purpose [icosfit_optimizer](./icosfit_optimizer) class.
+An understanding of the basics of icosfit_optimizer is a prerequisite for working with baseline_optimizer.
+
 Features:
 * Create new baseline configurations and compare results
 * Analyze scaling and rescale baseline parameters
