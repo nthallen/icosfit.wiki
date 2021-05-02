@@ -12,6 +12,11 @@ The user interface displayed allows the user to directly compare fit outputs fro
 - iterations: a measure of how long it took the fit to run
 - nfev: number of function evaluations, another measure of how long the fit took to run
 
+There are several customized tools designed to address specific common optimizations:
+* [baseline_optimizer](./baseline_optimizer-class): build an optimal baseline file
+* epsilon2_optimizer: select the best value of epsilon2 for the fastest fits
+* maxiterations_optimizer: select the best value of MaxIterations for the fastest fits
+
 ## Analysis of long runs
 The basic idea of the optimizer classes is to run icosfit over a small number of representative scans to select the best fit configuration. It is not always possible to find a short contiguous set of scans that is representative of a longer run. In this case, it would be nice to select a small number of non-contiguous scans spanning the entire run. Unfortunately this presents challenges of its own. icosfit works best when the current scan is similar to the previous scan, i.e. the fit parameters are not too different, but when skipping dozens of scans, that is not always the case. In particular, icosfit has a particularly hard time if the baseline polynomial values are not 'pretty close' to the correct value.
 
