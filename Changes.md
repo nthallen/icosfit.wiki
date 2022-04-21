@@ -1,4 +1,14 @@
 # Changes
+### V4.3.1 April 21, 2022
+  * Added coadd capability:
+    * New coadd modifier to PTEFile statement:
+      * example: PTEFile = PTE.txt coadd;
+      * An additional column is added to the PTEFile format after the first column:
+        * Column 1: first scan number
+        * Column 2: last  scan number
+        * Column 3: Pressure
+        * etc.
+      * Assumes raw scans are increasing by one, but  tolerates missing scans
 ### V4.3.0 March 16, 2022
   * Updated Q(T) values from HITRAN and automated the update process, making it much easier to add new isotopologues
   * Added NoTee keyword to write directly to LogFile, suppressing output to the console
